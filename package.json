@@ -1,0 +1,11 @@
+{
+  "name": "w-tracking",
+  "version": "1.0.0",
+  "description": "W Tracking App for Workout and Walking",
+  "scripts": {
+    "build": "echo 'Static site, no build required'"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
